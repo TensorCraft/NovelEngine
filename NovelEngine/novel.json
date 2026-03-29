@@ -1,0 +1,107 @@
+{
+  "title": "Product Launch Demo",
+  "id": "product_launch_demo",
+  "cover": "",
+  "author": "Tensorcraft",
+  "entry": "Kickoff",
+  "images": [],
+  "audios": [],
+  "chapters": [
+    {
+      "name": "Kickoff",
+      "messages": [
+        {
+          "character": "Narrator",
+          "type": 0,
+          "value": "This sample starts in a product team war room a few hours before launch."
+        },
+        {
+          "character": "Guide",
+          "type": 0,
+          "value": "The engine plays the story as a chat thread, while JSON routes control where each choice leads."
+        },
+        {
+          "character": "You",
+          "type": 3,
+          "value": "",
+          "options": [
+            "Review the release checklist",
+            "Skip to the customer announcement"
+          ],
+          "routes": [
+            "Checklist",
+            "Announcement"
+          ]
+        }
+      ],
+      "unlocked": true
+    },
+    {
+      "name": "Checklist",
+      "messages": [
+        {
+          "character": "Guide",
+          "type": 0,
+          "value": "The checklist branch demonstrates a deeper scene before the ending marker appears."
+        },
+        {
+          "character": "Producer",
+          "type": 0,
+          "value": "Progress is persisted to disk, so reopening the app resumes from the current chapter and line."
+        },
+        {
+          "character": "System",
+          "type": 4,
+          "value": "Demo branch complete. Open Timeline to inspect the generated route graph."
+        }
+      ],
+      "end": true
+    },
+    {
+      "name": "Announcement",
+      "messages": [
+        {
+          "character": "Producer",
+          "type": 0,
+          "value": "The announcement branch keeps the sample short and shows how a second ending becomes another reachable node."
+        },
+        {
+          "character": "System",
+          "type": 4,
+          "value": "Demo branch complete. Switch demos in Settings to load the second bundled script."
+        }
+      ],
+      "end": true
+    }
+  ],
+  "characters": [
+    {
+      "name": "Narrator",
+      "avatar": "",
+      "type": 1
+    },
+    {
+      "name": "Guide",
+      "avatar": "",
+      "type": 1
+    },
+    {
+      "name": "Producer",
+      "avatar": "",
+      "type": 1
+    },
+    {
+      "name": "You",
+      "avatar": "",
+      "type": 0
+    },
+    {
+      "name": "System",
+      "avatar": "",
+      "type": 1
+    }
+  ],
+  "collections": [],
+  "currentChapter": "",
+  "currentMsgIndex": 0
+}

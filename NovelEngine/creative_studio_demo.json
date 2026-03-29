@@ -1,0 +1,112 @@
+{
+  "title": "Creative Studio Demo",
+  "id": "creative_studio_demo",
+  "cover": "",
+  "author": "Tensorcraft",
+  "entry": "Morning Sync",
+  "images": [],
+  "audios": [],
+  "chapters": [
+    {
+      "name": "Morning Sync",
+      "messages": [
+        {
+          "character": "Narrator",
+          "type": 0,
+          "value": "A small studio team is deciding how to shape a launch-week story reveal."
+        },
+        {
+          "character": "Producer",
+          "type": 0,
+          "value": "We only need one branch to showcase the engine. Do we highlight collaboration or polish?"
+        },
+        {
+          "character": "You",
+          "type": 3,
+          "value": "",
+          "options": [
+            "Show the team reviewing the script together",
+            "Skip ahead to the polished release note"
+          ],
+          "routes": [
+            "Review Pass",
+            "Release Note"
+          ]
+        }
+      ],
+      "unlocked": true
+    },
+    {
+      "name": "Review Pass",
+      "messages": [
+        {
+          "character": "Designer",
+          "type": 0,
+          "value": "Let the reader see feedback happen in real time. That makes the branching feel intentional."
+        },
+        {
+          "character": "Engineer",
+          "type": 0,
+          "value": "And the timeline view can prove the graph is generated from routes instead of hard-coded UI."
+        },
+        {
+          "character": "System",
+          "type": 4,
+          "value": "Branch complete. Open Timeline to inspect the generated structure."
+        }
+      ],
+      "end": true
+    },
+    {
+      "name": "Release Note",
+      "messages": [
+        {
+          "character": "Producer",
+          "type": 0,
+          "value": "Then we keep it concise: script data in JSON, chat playback in SwiftUI, state synced locally and remotely."
+        },
+        {
+          "character": "System",
+          "type": 4,
+          "value": "Branch complete. Switch demos in Settings to load another bundled script."
+        }
+      ],
+      "end": true
+    }
+  ],
+  "characters": [
+    {
+      "name": "Narrator",
+      "avatar": "",
+      "type": 1
+    },
+    {
+      "name": "Producer",
+      "avatar": "",
+      "type": 1
+    },
+    {
+      "name": "Designer",
+      "avatar": "",
+      "type": 1
+    },
+    {
+      "name": "Engineer",
+      "avatar": "",
+      "type": 1
+    },
+    {
+      "name": "You",
+      "avatar": "",
+      "type": 0
+    },
+    {
+      "name": "System",
+      "avatar": "",
+      "type": 1
+    }
+  ],
+  "collections": [],
+  "currentChapter": "",
+  "currentMsgIndex": 0
+}
